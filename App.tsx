@@ -4,12 +4,10 @@ import Spinner from './components/Spinner';
 
 const Card: React.FC<{
   title: string;
-  step: number;
   children: React.ReactNode;
-}> = ({ title, step, children }) => (
+}> = ({ title, children }) => (
   <div className={`bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 md:p-8 shadow-2xl ring-1 ring-white/10`}>
     <div className="flex items-center mb-6">
-      <div className="flex items-center justify-center w-10 h-10 rounded-full bg-indigo-600 text-white font-bold text-lg mr-4">{step}</div>
       <h2 className="text-2xl font-bold text-white tracking-tight">{title}</h2>
     </div>
     <div className="space-y-6">{children}</div>
@@ -62,7 +60,7 @@ const App: React.FC = () => {
         )}
 
         <div className="space-y-8">
-          <Card title="Design Your Logo" step={1}>
+          <Card title="Design Your Logo">
             <div>
               <label htmlFor="description" className="block text-sm font-medium text-gray-300 mb-2">
                 Describe your company or brand
